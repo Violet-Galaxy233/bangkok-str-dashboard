@@ -288,16 +288,21 @@ export function BangkokMap({
           </span>
         </div>
         {showRail && (
-          <div className="mt-2 flex items-center gap-2.5 border-t border-slate-200 pt-1.5 text-[10.5px] font-semibold text-slate-700">
-            <span className="flex items-center gap-1">
-              <span className="h-2.5 w-2.5 rounded-full bg-green-600 ring-1 ring-white" /> BTS (61)
-            </span>
-            <span className="flex items-center gap-1">
-              <span className="h-2.5 w-2.5 rounded-full bg-blue-600 ring-1 ring-white" /> MRT (50)
-            </span>
-            <span className="flex items-center gap-1">
-              <span className="h-2.5 w-2.5 rounded-full bg-red-600 ring-1 ring-white" /> ARL (8)
-            </span>
+          <div className="mt-2 border-t border-slate-200 pt-1.5">
+            <div className="mb-1 text-[9.5px] font-medium text-slate-500">
+              119 physical hubs (consolidated from 125 raw stations)
+            </div>
+            <div className="flex items-center gap-2.5 text-[10.5px] font-semibold text-slate-700">
+              <span className="flex items-center gap-1">
+                <span className="h-2.5 w-2.5 rounded-full bg-green-600 ring-1 ring-white" /> BTS (61)
+              </span>
+              <span className="flex items-center gap-1">
+                <span className="h-2.5 w-2.5 rounded-full bg-blue-600 ring-1 ring-white" /> MRT (50)
+              </span>
+              <span className="flex items-center gap-1">
+                <span className="h-2.5 w-2.5 rounded-full bg-red-600 ring-1 ring-white" /> ARL (8)
+              </span>
+            </div>
           </div>
         )}
       </div>

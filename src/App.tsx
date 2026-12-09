@@ -32,7 +32,7 @@ export function App() {
   const headline =
     page === 1
       ? 'Bangkok Short-Term Rentals: Core-Rail Proximity (≤0.5 km) Exhibits a +46.1% Higher Median Asking Price, Yet 36.3% of Supply Is Low-Activity Commercial Inventory'
-      : 'Pre-Launch Decision Tree Cuts Nightly Asking-Price MAE by 42.5% (฿679 vs. ฿1,182 Median Baseline) Using 31 Pre-Launch Features';
+      : 'Pre-Launch Decision Tree Cuts Nightly Asking-Price MAE by 42.7% (฿679 vs. ฿1,186 Baseline) Using 31 Pre-Launch Features';
 
   return (
     <div className="min-h-screen bg-slate-50/90 text-slate-900">

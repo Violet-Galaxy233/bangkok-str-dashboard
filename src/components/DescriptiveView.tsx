@@ -332,9 +332,9 @@ export function DescriptiveView({ data }: DescriptiveViewProps) {
   const kmOption = useMemo<echarts.EChartsOption>(() => {
     const colorMap: Record<string, string> = {
       'Upscale Villas': '#1B365D',
-      'Core Transit Stars': '#0D9488',
-      'Idle Commercial': '#E05A47',
-      'Long-Term ≥28d': '#E69F00',
+      'High-Perf. Central': '#0D9488',
+      'Low-Activity Comm.': '#E05A47',
+      'Longer-Stay ≥28d': '#E69F00',
       'Outer Suburban': '#64748B',
     };
     return {
@@ -346,7 +346,7 @@ export function DescriptiveView({ data }: DescriptiveViewProps) {
         textStyle: { color: '#F8FAFC', fontSize: 12 },
         formatter: (params: unknown) => {
           const d = (params as { data: { meta: DashboardBundle['km'][0] } }).data.meta;
-          return `<b>${d.persona}</b><br/>Portfolio Share: <b>${d.share}%</b> (${d.n.toLocaleString()} listings)<br/>Median Price: <b>฿${d.price.toLocaleString()}</b><br/>Mean Amenities: <b>${d.amen}</b><br/>Median Occupancy: <b>${d.occ} nights/yr</b><br/>Median Rail Dist: <b>${d.rail} km</b>`;
+          return `<b>${d.persona}</b><br/>Portfolio Share: <b>${d.share}%</b> (${d.n.toLocaleString()} listings)<br/>Median Asking Price: <b>฿${d.price.toLocaleString()}</b><br/>Mean Amenities: <b>${d.amen}</b><br/>Median Est. Occupancy: <b>${d.occ} nights/yr</b><br/>Median Rail Dist: <b>${d.rail} km</b>`;
         },
       },
       xAxis: {
@@ -387,7 +387,7 @@ export function DescriptiveView({ data }: DescriptiveViewProps) {
               position:
                 r.short === 'Upscale Villas'
                   ? 'left'
-                  : r.short === 'Outer Suburban' || r.short === 'Long-Term ≥28d'
+                  : r.short === 'Outer Suburban' || r.short === 'Longer-Stay ≥28d'
                   ? 'bottom'
                   : 'top',
               distance: 5,
@@ -534,7 +534,7 @@ export function DescriptiveView({ data }: DescriptiveViewProps) {
           {[
             ['ALL', 'All Stays'],
             ['Short-Term (<28d)', 'Short-Term'],
-            ['Long-Term (>=28d)', 'Long-Term ≥28d'],
+            ['Long-Term (>=28d)', 'Longer-Stay ≥28d'],
           ].map(([val, lbl]) => (
             <button
               key={val}

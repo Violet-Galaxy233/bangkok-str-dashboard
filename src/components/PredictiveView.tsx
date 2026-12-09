@@ -53,7 +53,7 @@ const PRESETS = [
     amenities: { pool: true, kitchen: true, gym: true, elevator: true, selfCheckin: true, washer: true, workspace: true, sauna: true },
   },
   {
-    label: 'Long-Term ≥28d Huai Khwang',
+    label: 'Longer-Stay ≥28d Huai Khwang',
     district: 'Huai Khwang',
     roomType: 'Entire home/apt',
     propGroup: 'Condo',
